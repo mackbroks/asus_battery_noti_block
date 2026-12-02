@@ -2,6 +2,10 @@
 
 Silences **only** the ASUS charger plugged/unplugged and battery care mode notifications on Windows, while keeping all other system notifications working normally.
 
+| Before | After |
+| :---: | :---: |
+| ![Before](gifs/2575820b-a73d-482b-b459-ab1250edd8d7.gif) | ![After](gifs/78b248a2-d419-49da-9f66-b508c85d356b.gif) |
+
 ## TLDR
 
 * **Prereqs:** Windows 10/11, Administrator PowerShell, Python 3.10+ *(optional: VS 2022 `x86` C++ tools + `git`)* — [details](#prerequisites)
