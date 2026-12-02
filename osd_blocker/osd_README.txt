@@ -1,0 +1,1 @@
+OSD stands for On-Screen Display

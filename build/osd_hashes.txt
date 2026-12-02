@@ -1,0 +1,13 @@
+# osd_hook.dll configuration (auto-reloaded when modified)
+#
+# Phase 1: Leave mode=log to capture bitmap hashes in:
+#   %LOCALAPPDATA%\AsusBatteryNotiBlock\osd_hook.log
+#
+# Phase 2: Change to mode=block and list the Plugged-In / On-Battery
+#   full= 64-bit hex hashes below (one per line).
+
+mode=block
+
+# Charger Plugged-In / On-Battery full bitmap hashes
+0xB18E61FC82001185
+0x149C34F1A408E9C2

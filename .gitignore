@@ -1,0 +1,8 @@
+build/*.obj
+build/*.exp
+build/*.lib
+build/*.pdb
+third_party/minhook/
+__pycache__/
+*.pyc
+*.log
